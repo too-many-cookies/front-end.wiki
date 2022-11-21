@@ -1,3 +1,3 @@
-# Front End Technical Documentation
+# Technical Documentation
 
 The Operational Analytics front end is a single page application written in React. 
