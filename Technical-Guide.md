@@ -23,4 +23,4 @@ Bootstrap is a css framework that is being used to help in the styling of compon
 Chart.js is used to create dynamic charts to display student analytics.
 
 ### js-cookie
-Js-cookie is used to provide 
+Js-cookie provides the application with simple access to cookies, which are used to handle user authenitcation.
