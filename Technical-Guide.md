@@ -4,7 +4,10 @@ The Operational Analytics front end is a single page application written in Reac
 
 ## Getting started
 
-To run the application locally, 
+To run the application locally, clone the repository and run
+```bash
+npm run start
+```
 
 ## Dependencies
 
@@ -16,3 +19,8 @@ Axios is being used to handle calls to the API.
 ### Bootstrap
 Bootstrap is a css framework that is being used to help in the styling of components.
 
+### Chart.js
+Chart.js is used to create dynamic charts to display student analytics.
+
+### js-cookie
+Js-cookie is used to provide 
