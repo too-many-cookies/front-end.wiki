@@ -4,32 +4,32 @@ This is the main section for Operational Analytics user documentation. User docu
 
 Other pages are available for you to navigate and explore below.
 
-1.1	 Login
+##	 Login
 
 This page explains how to login to the Operational Analytics Page for Professor and Admin accounts.
 
-1.1.1	Professor and Admin User
+###	Professor and Admin User
 
 1.	Navigate to https://dev.tmcgroup.site/login, the Operational Analytics website will come up
 2.	Type in your username and password in their respective fields
 3.	Click Login, a successful login will take you to the Home Page showing data analytics. A failed login, will prompt you to try to login again. 
 
-1.2	 Logout
+##	 Logout
 
 This page explains how to logout of the Operational Analytics Page for Professor and Admin accounts.
 
-1.2.1	Professor and Admin User
+###	Professor and Admin User
 
 1.	In the upper right-hand corner, you will see a Log Out button, click on it.  
 2.	You will be taken to the Login page
 
 You are now logged out
 
-1.3	 View Recent Activity
+##	 View Recent Activity
 
 This page explains how to view and navigate the recent activity page (Home Page) for Professor and Admin accounts.
 
-1.3.1	Professor User
+###	Professor User
 
 1.	Click on the Home button on the top left hand side of the nav bar, to the right of the logo. 
 2.	You will be taken to a page with two graphs and a table showing the 5 most recent activity logs. 
@@ -45,14 +45,14 @@ This page explains how to view and navigate the recent activity page (Home Page)
  
 8.	Clicking on Date & Time or User or Type will sort the data based on that field in increasing or decreasing order. An arrow will show to the right of the button showing whether it is in increase or decreasing order. 
  
-1.3.2	Admin User
+###	Admin User
 
 
-1.4	 View Classes Overview
+##	 View Classes Overview
 
 This page explains how to view and navigate the Classes Page for Professor and Admin accounts. 
 
-1.4.1	Professor User
+###	Professor User
 
 1.	Click on the Classes button on the top left-hand side of the nav bar, to the right of the logo. 
 2.	You will be taken to a page with one graph and a table showing overall data for each class associated with this professor
@@ -63,14 +63,14 @@ This page explains how to view and navigate the Classes Page for Professor and A
 
  
 
-1.4.2	Admin User
+###	Admin User
 
 
-1.5	 View Overview for One Class
+##	 View Overview for One Class
 
 This page explains how to view and navigate a page for a specific Class for both a Professor and Admin accounts. 
 
-1.5.1	Professor User
+###	Professor User
 
 1.	A. Hover over the Classes button in the navbar, you will see a dropdown with a list of classes associated with this professor, click on any of those classes.
 
@@ -88,14 +88,14 @@ B. In the Classes Overview Page, in the Classes Table, click on any of the class
 
 7.	Clicking on the title of each column also sorts the data in the table, displaying an arrow to show if it’s in ascending or descending order. 
 
-1.5.2	Admin User
+###	Admin User
 
 
-1.6	 View Activity Log
+##	 View Activity Log
 
 This page explains how to view and navigate the Activity Log page for both Professor and Admin accounts. 
 
-1.6.1	Professor User
+###	Professor User
 
 1.	Click on the Activity Log button on the top left-hand side of the nav bar, to the right of the logo. 
 2.	You will be taken to a page with one donut graph, and a table with all activity for all classes.
@@ -104,14 +104,14 @@ This page explains how to view and navigate the Activity Log page for both Profe
 5.	You will be able to navigate through different pages of the table by clicking the arrows at the bottom. 
  
 
-1.6.2	Admin User
+###	Admin User
 
 
-1.7	 Submit Feedback
+##	 Submit Feedback
 
 This page explains how to view, navigate, and submit feedback for the Professor account.
 
-1.7.1	Professor User
+###	Professor User
 
 1.	Click on the Feedback button, on the top right hand side of the page to the left of the Log Out button. 
 2.	You will be taken to a page with a text box to type in any feedback to the admin and a button to send. 
@@ -121,14 +121,14 @@ This page explains how to view, navigate, and submit feedback for the Professor 
  
 5.	Click Send Feedback to submit and send your message to the admin. 
 
-1.7.2	Admin User
+###	Admin User
 
 
-1.8	 View Notifications
+##	 View Notifications
 
 This page explains how to view and navigate the notifications page for both Professor and Admin accounts. 
 
-1.8.1	Professor User
+###	Professor User
 1.	On the top right-hand side of the nav bar you will see a bell with a badge showing the number of notifications you have. 
  
 2.	Click on the Bell to view a summary of your notifications. 
