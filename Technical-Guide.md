@@ -69,22 +69,22 @@ The src directory contains two directories along with the following files:
 **components directory** 
 
 Components: 
-* ActivityLogTable.tsx : Page used to create the activity log table, grabs all successful and failed logins, saves it into an object and passes data into the table.
-* BarChart.tsx : Page used to create the bar chart, uses the GraphData interface to take in data in a specified format (labels & dataset).
-* ClassBarChart.tsx : Page used to create the bar chart with data, grabs all successful and failed logins, saves it into an object and passes data into the table. Uses the GraphData interface to take in data in a specified format (labels & dataset).
-* ClassTable.tsx : Page used to create a table for the classes. Formats table to take in data and populate the table with the appropriate information (settings labels and setting url link for each class).
-* DonutChart.tsx : 
-* Navbar.tsx
-* RecentLogTable.tsx
-* StudentTable.tsx
+* ```ActivityLogTable.tsx``` : Page used to create the activity log table, grabs all successful and failed logins, saves it into an object and passes data into the table.
+* ```BarChart.tsx``` : Page used to create the bar chart, uses the GraphData interface to take in data in a specified format (labels & dataset).
+* ```ClassBarChart.tsx``` : Page used to create the bar chart with data, grabs all successful and failed logins, saves it into an object and passes data into the table. Uses the GraphData interface to take in data in a specified format (labels & dataset).
+* ```ClassTable.tsx``` : Page used to create a table for the classes. Formats table to take in data and populate the table with the appropriate information (settings labels and setting url link for each class).
+* ```DonutChart.tsx``` : 
+* ```Navbar.tsx``` : 
+* ```RecentLogTable.tsx``` :
+* ```StudentTable.tsx``` : 
 
 **pages directory**
-* Activitylog.tsx
-* Class.tsx
-* Classes.tsx
-* Feedback.tsx
-* Home.tsx
-* Login.tsx
+* ```Activitylog.tsx``` : 
+* ```Class.tsx``` : 
+* ```Classes.tsx``` : 
+* ```Feedback.tsx``` : 
+* ```Home.tsx``` : 
+* ```Login.tsx``` : 
 
 **styles directory**
 
