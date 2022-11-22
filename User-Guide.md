@@ -21,6 +21,8 @@ This page explains how to logout of the Operational Analytics Page for Professor
 ###	Professor and Admin User
 
 1.	In the upper right-hand corner, you will see a Log Out button, click on it.  
+<img width="468" alt="Picture1" src="https://user-images.githubusercontent.com/35965473/203387967-f9d4620f-5891-43f1-8c0e-e35ff0a6ff5d.png">
+
 2.	You will be taken to the Login page
 
 You are now logged out
