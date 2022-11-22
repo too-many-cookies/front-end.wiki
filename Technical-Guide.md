@@ -58,7 +58,7 @@ Typescript adds optional types to Javascript to ensure cleaner code.
 
 ## Frontend Structure
 
-The Frontend repository contains the package.json and package-lock.json files that contain information on what packages the web application uses 
+The Frontend repository contains the package.json and package-lock.json files that contain information on what packages the web application uses.
 
 ### SRC DIRECTORY 
 The src directory contains the following files: 
