@@ -66,7 +66,7 @@ The src directory contains two directories along with the following files:
 * ```index.tsx```: Serves as an entry point for the application, has routes to display the appropriate pages based on which url path is entered.
 * ```Interfaces.tsx```: Code to define interfaces used as templates for objects that are used in components and/or saving data grabbed from the database. 
 
-**components directory** 
+#### **components directory** 
 
 Components: 
 * ```ActivityLogTable.tsx``` : Page used to create the activity log table, grabs all successful and failed logins, saves it into an object and passes data into the table.
