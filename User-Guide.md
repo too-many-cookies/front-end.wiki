@@ -152,7 +152,16 @@ This page explains how to view, navigate, and submit feedback for the Professor 
 
 5.	Click Send Feedback to submit and send your message to the admin. 
 
-###	Admin User
+## View Feedback
+
+This page explains how to view any feedback that the admin has received. 
+
+### Admin User
+
+1.      Click on the Feedback button, on the top right hand side of the page to the left of the Log Out button. 
+2.	You will be taken to a page with that lists all the feedback that professors have submitted
+
+<img width="464" alt="Screenshot 2022-11-22 at 1 12 17 PM" src="https://user-images.githubusercontent.com/35965473/203390084-1f458bca-f38a-40ab-a6dc-5f66d697e012.png">
 
 
 ##	 View Notifications
