@@ -55,3 +55,38 @@ React-dom is required for React to interact with the DOM.
 
 ### Typescript
 Typescript adds optional types to Javascript to ensure cleaner code.
+
+## Frontend Structure
+
+The Frontend repository contains the package.json and package-lock.json files that contain information on what packages the web application uses 
+
+### SRC DIRECTORY 
+The src directory contains the following files: 
+•	App.tsx
+•	Index.tsx
+•	Interfaces.tsx
+
+**components directory** 
+
+Components: 
+•	ActivityLogTable.tsx
+•	BarChart.tsx
+•	ClassesBarChart.tsx
+•	ClassTable.tsx
+•	DonutChart.tsx
+•	Navbar.tsx
+•	RecentLogTable.tsx
+•	StudentTable.tsx
+
+**pages directory**
+•	Activitylog.tsx
+•	Class.tsx
+•	Classes.tsx
+•	Feedback.tsx
+•	Home.tsx
+•	Login.tsx
+
+**styles directory**
+
+
+### PUBLIC DIRECTORY
