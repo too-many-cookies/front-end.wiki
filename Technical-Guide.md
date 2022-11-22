@@ -6,13 +6,14 @@ The Operational Analytics front end is a single page application written in Reac
 
 APPLICATION (DYNAMIC) PAGES
 
-Any dynamic pages should be created and edited in the Front End Repository in the ```src/pages directory.```
+Any dynamic pages should be created and edited in the Front End Repository in the ```src/pages``` directory.
 
 INSTALLLING PACKAGES
 
 If you are adding any pages and need to install packages run the following command: 
-
+```bash
 npm install <package-name>
+```
 
 SERVING/RUNNING THE PAGE
 
