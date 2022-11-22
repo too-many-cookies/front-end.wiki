@@ -61,19 +61,19 @@ Typescript adds optional types to Javascript to ensure cleaner code.
 The Frontend repository contains the package.json and package-lock.json files that contain information on what packages the web application uses.
 
 ### SRC DIRECTORY 
-The src directory contains the following files: 
-* App.tsx
-* Index.tsx
-* Interfaces.tsx
+The src directory contains two directories along with the following files: 
+* ```App.tsx```: Contains the code to display the web application 
+* ```index.tsx```: Serves as an entry point for the application, has routes to display the appropriate pages based on which url path is entered.
+* ```Interfaces.tsx```: Code to define interfaces used as templates for objects that are used in components and/or saving data grabbed from the database. 
 
 **components directory** 
 
 Components: 
-* ActivityLogTable.tsx
-* BarChart.tsx
-* ClassesBarChart.tsx
-* ClassTable.tsx
-* DonutChart.tsx
+* ActivityLogTable.tsx : Page used to create the activity log table, grabs all successful and failed logins, saves it into an object and passes data into the table.
+* BarChart.tsx : Page used to create the bar chart, uses the GraphData interface to take in data in a specified format (labels & dataset).
+* ClassBarChart.tsx : Page used to create the bar chart with data, grabs all successful and failed logins, saves it into an object and passes data into the table. Uses the GraphData interface to take in data in a specified format (labels & dataset).
+* ClassTable.tsx : Page used to create a table for the classes. Formats table to take in data and populate the table with the appropriate information (settings labels and setting url link for each class).
+* DonutChart.tsx : 
 * Navbar.tsx
 * RecentLogTable.tsx
 * StudentTable.tsx
