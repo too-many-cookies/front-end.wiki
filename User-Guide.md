@@ -127,6 +127,8 @@ This page explains how to view and navigate the Activity Log page for both Profe
 4.	The table shows the student’s name, username, action (successful/failed login) and date & time. 
 5.	You will be able to navigate through different pages of the table by clicking the arrows at the bottom. 
  
+![Picture10](https://user-images.githubusercontent.com/35965473/203388877-a94642b8-f3d8-44f7-84c4-4c639cef2e31.png)
+
 
 ###	Admin User
 
@@ -139,10 +141,15 @@ This page explains how to view, navigate, and submit feedback for the Professor 
 
 1.	Click on the Feedback button, on the top right hand side of the page to the left of the Log Out button. 
 2.	You will be taken to a page with a text box to type in any feedback to the admin and a button to send. 
+
+![Picture11](https://user-images.githubusercontent.com/35965473/203388929-31ad4097-95c5-4242-9ab8-b54c38efc97b.png)
  
+
 3.	Type any message you want to send to the admin.
 4.	To resize the textbook click on the corner on the bottom right hand side of the textbox and drag. 
  
+<img width="209" alt="Picture12" src="https://user-images.githubusercontent.com/35965473/203388978-fe36e0e6-ecfc-44aa-8463-9d911b876445.png">
+
 5.	Click Send Feedback to submit and send your message to the admin. 
 
 ###	Admin User
@@ -154,8 +161,14 @@ This page explains how to view and navigate the notifications page for both Prof
 
 ###	Professor User
 1.	On the top right-hand side of the nav bar you will see a bell with a badge showing the number of notifications you have. 
+
+<img width="157" alt="Picture13" src="https://user-images.githubusercontent.com/35965473/203389049-bd66b104-fb45-4f36-a681-ec66249d4a54.png">
+
  
 2.	Click on the Bell to view a summary of your notifications. 
+
+<img width="237" alt="Picture14" src="https://user-images.githubusercontent.com/35965473/203389107-72ab6544-cbfc-4269-a039-02dfd7fbfdf7.png">
+
   
 3.	You will see a list of the student’s username and the number of times they failed to login as well as the date. 
 
