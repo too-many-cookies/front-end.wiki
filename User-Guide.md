@@ -38,14 +38,25 @@ This page explains how to view and navigate the recent activity page (Home Page)
 3.	The graph on the right, shows successful logins in total for all classes associated with this professor.
 4.	Hovering over each bar will give you the date and the actual number of successful logins that day.
  
+<img width="331" alt="Picture2" src="https://user-images.githubusercontent.com/35965473/203388089-1ae33840-a12a-4066-99ab-1677add71e3e.png">
+
 
 5.	The graph on the left, shows failed logins in total for all classes associated with this professor.
 6.	Hovering over each bar will give you the date and the actual number of failed logins that day. 
  
+<img width="343" alt="Picture3" src="https://user-images.githubusercontent.com/35965473/203388171-a92f998f-58f5-4fda-9423-3e0c8cd04230.png">
+
 
 7.	Below the two graphs, you will see a Recent Activity Table that lists the last 5 logs of activity, showing the date & time, username of the student, and what type of log it was (successful or failed login)
+
  
+![Picture15](https://user-images.githubusercontent.com/35965473/203388353-b919b6d0-df8a-4087-8b9e-f5fbdd44b4d7.png)
+
+
 8.	Clicking on Date & Time or User or Type will sort the data based on that field in increasing or decreasing order. An arrow will show to the right of the button showing whether it is in increase or decreasing order. 
+
+<img width="90" alt="Picture4" src="https://user-images.githubusercontent.com/35965473/203388378-2341a911-e053-4602-926f-e28563d98b9e.png">
+
  
 ###	Admin User
 
@@ -58,12 +69,19 @@ This page explains how to view and navigate the Classes Page for Professor and A
 
 1.	Click on the Classes button on the top left-hand side of the nav bar, to the right of the logo. 
 2.	You will be taken to a page with one graph and a table showing overall data for each class associated with this professor
-3.	The graph shows statistics for failed logins for each class (each having a different color to easily differentiate between the different classes)  
+3.	The graph shows statistics for failed logins for each class (each having a different color to 
+easily differentiate between the different classes)  
+
+![Picture5](https://user-images.githubusercontent.com/35965473/203388460-091582f3-5531-4a5a-a0a3-acd6283fd179.png)
+
+
 4.	Hovering over each bar, gives total failed logins for that class. 
 5.	The index on the right of the graph shows the code name for each class and the associated color for that class. 
 6.	The Classes Table below the graph shows a list of classes with the class name, class section, number of students in the class, and the number of students that have successfully logged in at least once. 
 
  
+![Picture6](https://user-images.githubusercontent.com/35965473/203388504-d375da17-de22-40ac-b506-adb2bfd9819b.png)
+
 
 ###	Admin User
 
@@ -76,9 +94,12 @@ This page explains how to view and navigate a page for a specific Class for both
 
 1.	A. Hover over the Classes button in the navbar, you will see a dropdown with a list of classes associated with this professor, click on any of those classes.
 
- 
+<img width="233" alt="Picture7" src="https://user-images.githubusercontent.com/35965473/203388555-f764e362-95e8-447c-9bc8-c20c4a2175ab.png">
+
 
 B. In the Classes Overview Page, in the Classes Table, click on any of the classes listed
+
+<img width="262" alt="Picture8" src="https://user-images.githubusercontent.com/35965473/203388596-91c1949e-e965-4a98-b975-84f8285f67e7.png">
  
 2.	You will be taken to a page with the title of the class chosen, three graphs and a table.
 3.	The first bar graph shows data for all successful logins for this specific class. 
@@ -86,6 +107,7 @@ B. In the Classes Overview Page, in the Classes Table, click on any of the class
 5.	The third graph (donut graph) shows both successful and failed logging.
 6.	The table below the graphs shows each student’s name, their username, whether they are instantiated, and the time of the last activity.
 
+![Picture9](https://user-images.githubusercontent.com/35965473/203388684-1fdcf6e6-629e-4aaa-8c8e-8b6ce45f9250.png)
  
 
 7.	Clicking on the title of each column also sorts the data in the table, displaying an arrow to show if it’s in ascending or descending order. 
