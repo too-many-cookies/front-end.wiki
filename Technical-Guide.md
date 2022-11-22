@@ -62,29 +62,29 @@ The Frontend repository contains the package.json and package-lock.json files th
 
 ### SRC DIRECTORY 
 The src directory contains the following files: 
-•	App.tsx
-•	Index.tsx
-•	Interfaces.tsx
+* App.tsx
+* Index.tsx
+* Interfaces.tsx
 
 **components directory** 
 
 Components: 
-•	ActivityLogTable.tsx
-•	BarChart.tsx
-•	ClassesBarChart.tsx
-•	ClassTable.tsx
-•	DonutChart.tsx
-•	Navbar.tsx
-•	RecentLogTable.tsx
-•	StudentTable.tsx
+* ActivityLogTable.tsx
+* BarChart.tsx
+* ClassesBarChart.tsx
+* ClassTable.tsx
+* DonutChart.tsx
+* Navbar.tsx
+* RecentLogTable.tsx
+* StudentTable.tsx
 
 **pages directory**
-•	Activitylog.tsx
-•	Class.tsx
-•	Classes.tsx
-•	Feedback.tsx
-•	Home.tsx
-•	Login.tsx
+* Activitylog.tsx
+* Class.tsx
+* Classes.tsx
+* Feedback.tsx
+* Home.tsx
+* Login.tsx
 
 **styles directory**
 
