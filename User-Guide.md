@@ -2,7 +2,7 @@
 
 This is the main section for Operational Analytics user documentation. User documentation is divided into sub-categories based on the included systems. In this document, “Users” refers to Professors that will be using the application for day-to-day review of how the students are doing in their classes in terms of successful/failed logins.
 
-Other pages are available for you to navigate and explore below.
+Functionality works the same for both users but admins will be able to see data for all Classes.
 
 ##	 Login
 
@@ -31,7 +31,7 @@ You are now logged out
 
 This page explains how to view and navigate the recent activity page (Home Page) for Professor and Admin accounts.
 
-###	Professor User
+###	Professor and Admin User 
 
 1.	Click on the Home button on the top left hand side of the nav bar, to the right of the logo. 
 2.	You will be taken to a page with two graphs and a table showing the 5 most recent activity logs. 
@@ -39,7 +39,6 @@ This page explains how to view and navigate the recent activity page (Home Page)
 4.	Hovering over each bar will give you the date and the actual number of successful logins that day.
  
 <img width="331" alt="Picture2" src="https://user-images.githubusercontent.com/35965473/203388089-1ae33840-a12a-4066-99ab-1677add71e3e.png">
-
 
 5.	The graph on the left, shows failed logins in total for all classes associated with this professor.
 6.	Hovering over each bar will give you the date and the actual number of failed logins that day. 
@@ -57,15 +56,12 @@ This page explains how to view and navigate the recent activity page (Home Page)
 
 <img width="90" alt="Picture4" src="https://user-images.githubusercontent.com/35965473/203388378-2341a911-e053-4602-926f-e28563d98b9e.png">
 
- 
-###	Admin User
-
 
 ##	 View Classes Overview
 
 This page explains how to view and navigate the Classes Page for Professor and Admin accounts. 
 
-###	Professor User
+###	Professor and Admin User
 
 1.	Click on the Classes button on the top left-hand side of the nav bar, to the right of the logo. 
 2.	You will be taken to a page with one graph and a table showing overall data for each class associated with this professor
@@ -83,14 +79,11 @@ easily differentiate between the different classes)
 ![Picture6](https://user-images.githubusercontent.com/35965473/203388504-d375da17-de22-40ac-b506-adb2bfd9819b.png)
 
 
-###	Admin User
-
-
 ##	 View Overview for One Class
 
 This page explains how to view and navigate a page for a specific Class for both a Professor and Admin accounts. 
 
-###	Professor User
+###	Professor and Admin User
 
 1.	A. Hover over the Classes button in the navbar, you will see a dropdown with a list of classes associated with this professor, click on any of those classes.
 
@@ -108,18 +101,15 @@ B. In the Classes Overview Page, in the Classes Table, click on any of the class
 6.	The table below the graphs shows each student’s name, their username, whether they are instantiated, and the time of the last activity.
 
 ![Picture9](https://user-images.githubusercontent.com/35965473/203388684-1fdcf6e6-629e-4aaa-8c8e-8b6ce45f9250.png)
- 
 
 7.	Clicking on the title of each column also sorts the data in the table, displaying an arrow to show if it’s in ascending or descending order. 
-
-###	Admin User
 
 
 ##	 View Activity Log
 
 This page explains how to view and navigate the Activity Log page for both Professor and Admin accounts. 
 
-###	Professor User
+###	Professor and Admin User
 
 1.	Click on the Activity Log button on the top left-hand side of the nav bar, to the right of the logo. 
 2.	You will be taken to a page with one donut graph, and a table with all activity for all classes.
@@ -129,15 +119,11 @@ This page explains how to view and navigate the Activity Log page for both Profe
  
 ![Picture10](https://user-images.githubusercontent.com/35965473/203388877-a94642b8-f3d8-44f7-84c4-4c639cef2e31.png)
 
-
-###	Admin User
-
-
 ##	 Submit Feedback
 
 This page explains how to view, navigate, and submit feedback for the Professor account.
 
-###	Professor User
+###	Professor and Admin User
 
 1.	Click on the Feedback button, on the top right hand side of the page to the left of the Log Out button. 
 2.	You will be taken to a page with a text box to type in any feedback to the admin and a button to send. 
@@ -168,7 +154,7 @@ This page explains how to view any feedback that the admin has received.
 
 This page explains how to view and navigate the notifications page for both Professor and Admin accounts. 
 
-###	Professor User
+###	Professor and Admin User
 1.	On the top right-hand side of the nav bar you will see a bell with a badge showing the number of notifications you have. 
 
 <img width="157" alt="Picture13" src="https://user-images.githubusercontent.com/35965473/203389049-bd66b104-fb45-4f36-a681-ec66249d4a54.png">
