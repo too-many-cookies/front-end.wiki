@@ -4,10 +4,28 @@ The Operational Analytics front end is a single page application written in Reac
 
 ## Getting started
 
+APPLICATION (DYNAMIC) PAGES
+
+Any dynamic pages should be created and edited in the Front End Repository in the ```src/pages directory.```
+
+INSTALLLING PACKAGES
+
+If you are adding any pages and need to install packages run the following command: 
+
+npm install <package-name>
+
+SERVING/RUNNING THE PAGE
+
 To run the application locally, clone the repository and run
 ```bash
 npm run start
 ```
+
+This will spin up a development server hosted on port 3000, so to view the site you can go to: 
+http://localhost:3000/login
+
+Whenever you make a change, the page will auto reload with those changes applied. 
+
 
 ## Primary Dependencies
 
